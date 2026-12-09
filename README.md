@@ -1,7 +1,7 @@
-# tianqi.name
+# Rundong Wang
 
-My Personal Website:
+Personal and research homepage for Rundong Wang at [ec2ez4rd.github.io](https://ec2ez4rd.github.io/).
 
-Visit => [tianqi.name](https://tianqi.name).
+The homepage lives in `index.html` and uses `assets/css/profile.css`. Open `index.html` in a browser to preview changes. Edit the research section to add papers and code links.
 
-Powered by [Jekyll](http://jekyllrb.com/) & [TeXt Theme](https://github.com/kitian616/jekyll-TeXt-theme).
+GitHub Pages publishes from `master`. The blog uses [Jekyll](https://jekyllrb.com/) and the [TeXt Theme](https://github.com/kitian616/jekyll-TeXt-theme).
