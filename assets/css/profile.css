@@ -150,15 +150,16 @@ h3, h4 { font-size: 1.05rem; line-height: 1.4; letter-spacing: -.012em; }
 .paper-links { margin-top: .3rem; color: var(--muted); }
 .paper-links a { font-weight: 600; }
 
+.research-visual { margin: 0 0 .75rem; }
 .research-banner {
   display: block;
   width: 100%;
   height: auto;
-  margin-bottom: .75rem;
   border-radius: .45rem;
   background: var(--surface);
 }
 
+.research-visual figcaption { margin-top: .35rem; color: var(--muted); font-size: .875rem; }
 .site-footer { padding-block: 1.1rem 1.8rem; border-top: 1px solid var(--line); font-size: .9rem; }
 
 @media (max-width: 48rem) {
