@@ -16,20 +16,32 @@
   <title>Rundong Wang · NetEase Fuxi AI Singapore</title>
 </head>
 <body>
-  <main class="layout">
-    <header class="profile" id="about">
-      <img class="portrait" src="assets/images/rundong-wang.jpg" alt="Rundong Wang" width="144" height="144">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="layout header-inner">
+      <a class="site-name" href="#about">Rundong Wang</a>
+      <nav class="site-nav" aria-label="Site navigation">
+        <a href="#projects">Projects</a>
+        <a href="#research">Research</a>
+        <a href="#experience">Experience</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="layout" id="main">
+    <section class="profile" id="about" aria-labelledby="profile-name">
       <div>
-        <h1>Rundong Wang</h1>
+        <h1 id="profile-name">Rundong Wang</h1>
         <p class="role">Lead, NetEase Fuxi AI Singapore</p>
-        <p class="bio">I work on game AI, game creation, and reinforcement learning.</p>
-        <nav class="links" aria-label="Profile links">
-          <a href="https://scholar.google.com/citations?user=JEVpgE8AAAAJ&amp;hl=en">Google Scholar</a>
+        <p class="bio">I build and study AI agents for games. My work spans reinforcement learning, how agents cooperate, and tools that help people make games.</p>
+        <nav class="links profile-links" aria-label="Profile links">
+          <a class="scholar-link" href="https://scholar.google.com/citations?user=JEVpgE8AAAAJ&amp;hl=en">Google Scholar</a>
           <a href="https://github.com/EC2EZ4RD">GitHub</a>
           <a href="https://fuxi.netease.com/laboratory">NetEase Fuxi AI Lab</a>
         </nav>
       </div>
-    </header>
+      <img class="portrait" src="assets/images/rundong-wang.jpg" alt="Portrait of Rundong Wang" width="160" height="160">
+    </section>
 
     <section class="section" id="projects" aria-labelledby="projects-title">
       <div class="section-heading">
@@ -54,84 +66,90 @@
       </ul>
     </section>
 
-    <section class="section" id="experience" aria-labelledby="experience-title">
-      <h2 id="experience-title">Experience &amp; education</h2>
-      <ul class="entries experience-list">
-        <li>
-          <h3>StepFun</h3>
-          <p>Post-Training Researcher</p>
-        </li>
-        <li>
-          <h3>Tencent</h3>
-          <p>Game AI research for TiMi’s <em>Honor of Kings</em>.</p>
-          <div class="links paper-links">
-            <a href="https://arxiv.org/abs/2304.11632">Research paper</a>
-            <a href="https://sites.google.com/view/mcc-demo">Gameplay demos</a>
-          </div>
-        </li>
-        <li>
-          <h3>Nanyang Technological University</h3>
-          <p>PhD on cooperation among learning agents, co-advised by Prof. Bo An and Prof. Zinovi Rabinovich.</p>
-          <div class="links paper-links">
-            <a href="https://personal.ntu.edu.sg/boan/thesis/Wang_Rundong_PhD_Thesis.pdf">PhD thesis</a>
-          </div>
-        </li>
-      </ul>
-    </section>
+    <div class="details">
+      <section class="research" id="research" aria-labelledby="research-title">
+        <div class="section-heading">
+          <h2 id="research-title">Selected research</h2>
+          <a class="text-link" href="https://scholar.google.com/citations?user=JEVpgE8AAAAJ&amp;hl=en">All publications</a>
+        </div>
 
-    <section class="section" id="research" aria-labelledby="research-title">
-      <div class="section-heading">
-        <h2 id="research-title">Selected research</h2>
-        <a class="text-link" href="https://scholar.google.com/citations?user=JEVpgE8AAAAJ&amp;hl=en">All publications</a>
-      </div>
+        <ul class="entries publications">
+          <li class="featured-publication">
+            <h3>Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games</h3>
+            <p>A generalist agent that plays full-length games from screen pixels using keyboard and mouse controls.</p>
+            <p class="authors">Co-authored with Weihao Tan, Zhiyuan Hu, Bairen Yi, and others</p>
+            <div class="links paper-links">
+              <span>arXiv preprint · 2026</span>
+              <a href="https://arxiv.org/abs/2612.02332" aria-label="Lumine 2 paper">Paper</a>
+              <a href="https://www.lumine2-ai.org/" aria-label="Lumine 2 project page">Project</a>
+            </div>
+          </li>
+          <li>
+            <h3>Synapse: Trajectory-as-Exemplar Prompting with Memory for Computer Control</h3>
+            <p class="authors">Longtao Zheng, <strong>Rundong Wang</strong>, Xinrun Wang, Bo An</p>
+            <div class="links paper-links">
+              <span>ICLR · 2024</span>
+              <a href="https://arxiv.org/abs/2306.07863" aria-label="Synapse paper">Paper</a>
+              <a href="https://github.com/ltzheng/Synapse" aria-label="Synapse code">Code</a>
+            </div>
+          </li>
+          <li>
+            <h3>Multi-agent Multi-game Entity Transformer: Towards Generalist Models in MARL</h3>
+            <p class="authors"><strong>Rundong Wang</strong>, Weixuan Wang, Xianhan Zeng, Liang Wang, Zhengjie Liang, Yiming Gao, Feiyu Liu, Siqin Li, Xianliang Wang, Qiang Fu, Yang Wei, Lanxiao Huang, Longtao Zheng, Zinovi Rabinovich, Bo An</p>
+            <div class="links paper-links">
+              <span>DAI · 2024</span>
+              <a href="https://www.adai.ai/dai/2024/dai_papers/DAI2024_paper_19.pdf" aria-label="Multi-agent Multi-game Entity Transformer paper">Paper</a>
+            </div>
+          </li>
+          <li>
+            <h3>Learning Efficient Multi-agent Communication: An Information Bottleneck Approach</h3>
+            <p class="authors"><strong>Rundong Wang</strong>, Xu He, Runsheng Yu, Wei Qiu, Bo An, Zinovi Rabinovich</p>
+            <div class="links paper-links">
+              <span>ICML · 2020</span>
+              <a href="https://proceedings.mlr.press/v119/wang20i.html" aria-label="Learning Efficient Multi-agent Communication paper">Paper</a>
+              <a href="https://github.com/EC2EZ4RD/IMAC" aria-label="IMAC code">Code</a>
+            </div>
+          </li>
+          <li>
+            <h3>I²HRL: Interactive Influence-based Hierarchical Reinforcement Learning</h3>
+            <p class="authors"><strong>Rundong Wang</strong>, Runsheng Yu, Bo An, Zinovi Rabinovich</p>
+            <div class="links paper-links">
+              <span>IJCAI · 2020</span>
+              <a href="https://www.ijcai.org/proceedings/2020/433" aria-label="I²HRL paper">Paper</a>
+              <a href="https://github.com/EC2EZ4RD/I2HRL" aria-label="I²HRL code">Code</a>
+            </div>
+          </li>
+        </ul>
+      </section>
 
-      <ul class="entries">
-        <li>
-          <h3>Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games</h3>
-          <p class="authors">Co-authored with Weihao Tan, Zhiyuan Hu, Bairen Yi, and others</p>
-          <div class="links paper-links">
-            <span>arXiv preprint · 2026</span>
-            <a href="https://arxiv.org/abs/2612.02332" aria-label="Lumine 2 paper">Paper</a>
-            <a href="https://www.lumine2-ai.org/" aria-label="Lumine 2 project page">Project</a>
-          </div>
-        </li>
-        <li>
-          <h3>Synapse: Trajectory-as-Exemplar Prompting with Memory for Computer Control</h3>
-          <p class="authors">Longtao Zheng, <strong>Rundong Wang</strong>, Xinrun Wang, Bo An</p>
-          <div class="links paper-links">
-            <span>ICLR · 2024</span>
-            <a href="https://arxiv.org/abs/2306.07863" aria-label="Synapse paper">Paper</a>
-            <a href="https://github.com/ltzheng/Synapse" aria-label="Synapse code">Code</a>
-          </div>
-        </li>
-        <li>
-          <h3>Multi-agent Multi-game Entity Transformer: Towards Generalist Models in MARL</h3>
-          <p class="authors"><strong>Rundong Wang</strong>, Weixuan Wang, Xianhan Zeng, Liang Wang, Zhengjie Liang, Yiming Gao, Feiyu Liu, Siqin Li, Xianliang Wang, Qiang Fu, Yang Wei, Lanxiao Huang, Longtao Zheng, Zinovi Rabinovich, Bo An</p>
-          <div class="links paper-links">
-            <span>DAI · 2024</span>
-            <a href="https://www.adai.ai/dai/2024/dai_papers/DAI2024_paper_19.pdf" aria-label="Multi-agent Multi-game Entity Transformer paper">Paper</a>
-          </div>
-        </li>
-        <li>
-          <h3>Learning Efficient Multi-agent Communication: An Information Bottleneck Approach</h3>
-          <p class="authors"><strong>Rundong Wang</strong>, Xu He, Runsheng Yu, Wei Qiu, Bo An, Zinovi Rabinovich</p>
-          <div class="links paper-links">
-            <span>ICML · 2020</span>
-            <a href="https://proceedings.mlr.press/v119/wang20i.html" aria-label="Learning Efficient Multi-agent Communication paper">Paper</a>
-            <a href="https://github.com/EC2EZ4RD/IMAC" aria-label="IMAC code">Code</a>
-          </div>
-        </li>
-        <li>
-          <h3>I²HRL: Interactive Influence-based Hierarchical Reinforcement Learning</h3>
-          <p class="authors"><strong>Rundong Wang</strong>, Runsheng Yu, Bo An, Zinovi Rabinovich</p>
-          <div class="links paper-links">
-            <span>IJCAI · 2020</span>
-            <a href="https://www.ijcai.org/proceedings/2020/433" aria-label="I²HRL paper">Paper</a>
-            <a href="https://github.com/EC2EZ4RD/I2HRL" aria-label="I²HRL code">Code</a>
-          </div>
-        </li>
-      </ul>
-    </section>
+      <section class="experience" id="experience" aria-labelledby="experience-title">
+        <h2 id="experience-title">Experience &amp; education</h2>
+        <ul class="entries experience-list">
+          <li>
+            <h3>StepFun</h3>
+            <p>Post-Training Researcher</p>
+          </li>
+          <li>
+            <h3>Tencent</h3>
+            <p>Game AI research for TiMi’s <em>Honor of Kings</em>.</p>
+            <div class="links paper-links">
+              <a href="https://arxiv.org/abs/2304.11632">Research paper</a>
+              <a href="https://sites.google.com/view/mcc-demo">Gameplay demos</a>
+            </div>
+          </li>
+          <li>
+            <h3>Nanyang Technological University</h3>
+            <p>PhD on cooperation among learning agents, co-advised by Prof. Bo An and Prof. Zinovi Rabinovich.</p>
+            <div class="links paper-links">
+              <a href="https://personal.ntu.edu.sg/boan/thesis/Wang_Rundong_PhD_Thesis.pdf">PhD thesis</a>
+            </div>
+          </li>
+        </ul>
+      </section>
+    </div>
   </main>
+  <footer class="site-footer layout">
+    <a href="#top">Back to top</a>
+  </footer>
 </body>
 </html>
