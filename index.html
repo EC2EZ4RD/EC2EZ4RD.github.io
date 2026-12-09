@@ -44,23 +44,28 @@
     </section>
 
     <section class="section" id="projects" aria-labelledby="projects-title">
-      <div class="section-heading">
-        <h2 id="projects-title">Projects</h2>
-        <p class="section-note">Concept illustrations</p>
-      </div>
+      <h2 id="projects-title">Projects</h2>
       <ul class="project-grid">
         <li class="project-card">
-          <img src="assets/images/game-art-exploration.jpg" alt="An observatory prop in three styles, from clay miniature to ink sketch and painting" width="960" height="640" decoding="async">
+          <img src="assets/images/game-art-workbench.jpg" alt="Game Art Exploration workbench showing a stylized island, style presets, and rendering controls" width="1600" height="900" decoding="async">
           <div class="project-copy">
             <h3>Game Art Exploration</h3>
-            <p>Exploring AI-assisted workflows for game art and visual development.</p>
+            <p>A live workbench for comparing game art and UI styles, tuning rendering parameters, and exporting to Godot.</p>
+            <div class="links project-links">
+              <a href="https://ec2ez4rd.github.io/game-art-explorer/">Try the workbench</a>
+              <a href="https://github.com/EC2EZ4RD/game-art-explorer">Source</a>
+            </div>
           </div>
         </li>
         <li class="project-card">
-          <img src="assets/images/open-games.jpg" alt="Modular terrain tiles arranged into two different game worlds" width="960" height="640" decoding="async">
+          <img src="assets/images/open-games-gallery.png" alt="The Open Games website showing a gallery of playable browser games" width="1345" height="766" decoding="async">
           <div class="project-copy">
             <h3>Open Games</h3>
-            <p>Exploring ways to create, play, and remix games with AI.</p>
+            <p>A collection of small games you can play in your browser, published as <span lang="zh-CN">有限进步</span>.</p>
+            <div class="links project-links">
+              <a href="https://ec2ez4rd.github.io/games/">Play games</a>
+              <a href="https://github.com/EC2EZ4RD/games">Source</a>
+            </div>
           </div>
         </li>
       </ul>
@@ -83,6 +88,12 @@
               <a href="https://arxiv.org/abs/2612.02332" aria-label="Lumine 2 paper">Paper</a>
               <a href="https://www.lumine2-ai.org/" aria-label="Lumine 2 project page">Project</a>
             </div>
+            <figure class="paper-figure">
+              <a href="assets/images/lumine2-sash.png" aria-label="View the full Lumine 2 memory diagram">
+                <img src="assets/images/lumine2-sash.png" alt="Lumine 2’s SASH memory separates episodic history from recent observations and actions" width="1552" height="1344" loading="lazy" decoding="async">
+              </a>
+              <figcaption>SASH memory architecture · <a href="https://github.com/LumineResearch/Lumine2/blob/3a6d6deecbdd5551ef72eac1b79e667fedd8d9ce/server/docs/figures/history_sliding_a_v9.png">Lumine 2 documentation</a> · <a href="assets/licenses/lumine2-apache-2.0.txt">Apache 2.0</a></figcaption>
+            </figure>
           </li>
           <li>
             <h3>Synapse: Trajectory-as-Exemplar Prompting with Memory for Computer Control</h3>
@@ -92,6 +103,12 @@
               <a href="https://arxiv.org/abs/2306.07863" aria-label="Synapse paper">Paper</a>
               <a href="https://github.com/ltzheng/Synapse" aria-label="Synapse code">Code</a>
             </div>
+            <figure class="paper-figure">
+              <a href="assets/images/synapse-prompting.png" aria-label="View the full Synapse prompting comparison">
+                <img src="assets/images/synapse-prompting.png" alt="A comparison of RCI, MindAct, and Synapse trajectory-as-exemplar prompting" width="3680" height="1239" loading="lazy" decoding="async">
+              </a>
+              <figcaption>Prompting comparison · <a href="https://arxiv.org/html/2306.07863v3#S3.F2">Zheng et al., Figure 2</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></figcaption>
+            </figure>
           </li>
           <li>
             <h3>Multi-agent Multi-game Entity Transformer: Towards Generalist Models in MARL</h3>
@@ -124,27 +141,36 @@
 
       <section class="experience" id="experience" aria-labelledby="experience-title">
         <h2 id="experience-title">Experience &amp; education</h2>
-        <ul class="entries experience-list">
-          <li>
-            <h3>StepFun</h3>
-            <p>Post-Training Researcher</p>
-          </li>
-          <li>
-            <h3>Tencent</h3>
-            <p>Game AI research for TiMi’s <em>Honor of Kings</em>.</p>
-            <div class="links paper-links">
-              <a href="https://arxiv.org/abs/2304.11632">Research paper</a>
-              <a href="https://sites.google.com/view/mcc-demo">Gameplay demos</a>
-            </div>
-          </li>
-          <li>
-            <h3>Nanyang Technological University</h3>
-            <p>PhD on cooperation among learning agents, co-advised by Prof. Bo An and Prof. Zinovi Rabinovich.</p>
-            <div class="links paper-links">
-              <a href="https://personal.ntu.edu.sg/boan/thesis/Wang_Rundong_PhD_Thesis.pdf">PhD thesis</a>
-            </div>
-          </li>
-        </ul>
+        <div class="experience-group current-role">
+          <h3 class="group-title">Current</h3>
+          <h4>NetEase Fuxi AI Singapore</h4>
+          <p>Lead</p>
+        </div>
+        <div class="experience-group">
+          <h3 class="group-title">Previously</h3>
+          <ul class="entries experience-list">
+            <li>
+              <h4>StepFun</h4>
+              <p>Post-Training Researcher</p>
+            </li>
+            <li>
+              <h4>Tencent</h4>
+              <p>Game AI research for TiMi’s <em>Honor of Kings</em>.</p>
+              <div class="links paper-links">
+                <a href="https://arxiv.org/abs/2304.11632">Research paper</a>
+                <a href="https://sites.google.com/view/mcc-demo">Gameplay demos</a>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div class="experience-group education">
+          <h3 class="group-title">Education</h3>
+          <h4>Nanyang Technological University</h4>
+          <p>PhD on cooperation among learning agents, co-advised by Prof. Bo An and Prof. Zinovi Rabinovich.</p>
+          <div class="links paper-links">
+            <a href="https://personal.ntu.edu.sg/boan/thesis/Wang_Rundong_PhD_Thesis.pdf">PhD thesis</a>
+          </div>
+        </div>
       </section>
     </div>
   </main>
